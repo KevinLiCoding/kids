@@ -1,0 +1,16 @@
+{
+  "$schema": "https://zeabur.com/schema.json",
+  "name": "kids-coding-solutions",
+  "region": "cn-shanghai",
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": "3000"
+  },
+  "build": {
+    "command": "npm install && cd server && npm install && npm run build",
+    "outputDir": ".next"
+  },
+  "start": {
+    "command": "npm start"
+  }
+}
